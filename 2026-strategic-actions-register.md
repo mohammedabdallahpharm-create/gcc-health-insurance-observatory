@@ -126,6 +126,51 @@ These patterns are **preliminary**. They do not establish that every GCC market 
 - **Do not infer:** That the acquisition is complete; that health, life and pension products are already bundled; that employers have adopted the programmes; or that operating integration and financial synergies have been realised.
 - **Primary source:** [PureHealth — PureHealth Acquires Majority Stake in Hayah Insurance and Expands into Life Insurance and Pension Management](https://purehealth.ae/purehealth-acquires-majority-stake-in-hayah-insurance-and-expands-into-life-insurance-and-pension-management/), 24 November 2026.
 
+
+### UAE-08 — Healthy Longevity Medicine licensing and clinical-effectiveness reporting
+
+- **Dates:** 31 October 2024 (licensing framework); May 2026 (JAWDA guidance issued); H2 2026 (JAWDA guidance effective)
+- **Actor:** Department of Health — Abu Dhabi
+- **Action:** DoH introduced a licensing framework and clinic standard for Healthy Longevity Medicine Centres, then issued dedicated JAWDA performance indicators requiring semi-annual provider reporting on individualised clinical-effectiveness outcomes.
+- **Evidence status:** Formal DoH standards and reporting guidance. The clinic standard specifies multidisciplinary staffing and Malaffi integration. The JAWDA guidance states that the DoH team may use provider-submitted Shafafiya claims data to validate provider-reported JAWDA data.
+- **Strategic mechanism:** Connects specialist preventive-care delivery, workforce requirements, clinical outcome measurement and a claims-data validation channel.
+- **2027 implication to test:** Whether Healthy Longevity services acquire defined benefit codes, coverage and reimbursement pathways under Thiqa or commercial plans; whether JAWDA results influence provider contracting or payment; and whether workforce requirements translate into measurable recruitment/training changes.
+- **Do not infer:** That all preventive services are insured benefits, that Shafafiya validation equals insurer/TPA use of predictive analytics, or that outcome-based reimbursement is already broadly implemented.
+- **Primary sources:** [DoH — Healthy Longevity Medicine Centres licensing framework](https://www.doh.gov.ae/en/news/abu-dhabi-sets-standards-for-the-world-first-healthy-longevity-medicine-centres), 31 October 2024; [DoH — Healthy Longevity Medicine Clinic Standard](https://www.doh.gov.ae/-/media/DOH/StanddardOfLogeivity.ashx); [DoH — Healthy Longevity Medicine JAWDA Performance Indicators](https://www.doh.gov.ae/-/media/Feature/Muashir/Jawda/2026/Healthy-Longevity-Medicine-JAWDA-Guidance-V1-2026.ashx), May 2026.
+
+### UAE-09 — Abu Dhabi expands preventive-health research and data infrastructure
+
+- **Dates:** 21–22 October 2026
+- **Actors:** Department of Health — Abu Dhabi; WHOOP; Abu Dhabi Biobank; AstraZeneca; research and technology partners
+- **Action:** DoH announced a 24-month WHOOP research collaboration on wearable-derived health insights and coaching, a Trusted Research Environment for approved analysis of genomic and health data, and an Abu Dhabi Biobank–AstraZeneca collaboration to evaluate AI-supported predictive-health research.
+- **Evidence status:** Officially announced research programmes and infrastructure. The announcements establish intended scope and research arrangements, not clinical effectiveness, routine payer use or financial outcomes.
+- **Strategic mechanism:** Expands the evidence-generation layer for personalised prevention and earlier risk identification, with governed access to sensitive health and genomic datasets.
+- **2027 implication to test:** Study protocols, recruitment and completion milestones, published results, governance/access rules, clinical translation and any named payer participation.
+- **Do not infer:** That insurers or TPAs have access to identifiable genomic/wearable data, that predictive models are used for underwriting, or that claims savings have been achieved.
+- **Primary sources:** [DoH — WHOOP research collaboration](https://www.doh.gov.ae/en/news/doh-and-whoop-announce-strategic-research-collaboration-), 21 October 2026; [DoH — Trusted Research Environment](https://www.doh.gov.ae/en/news/doh-launches-trusted-research-environment-to-support-genomic-and-health-research), 21 October 2026; [Abu Dhabi Media Office — Biobank and AstraZeneca collaboration](https://www.mediaoffice.abudhabi/en/health/abu-dhabi-biobank-partners-with-astrazeneca-to-advance-predictive-healthcare/), 22 October 2026.
+
+### UAE-10 — AI-supported clinical information retrieval integrated into Malaffi
+
+- **Date:** 10 November 2026
+- **Actors:** Department of Health — Abu Dhabi; Abu Dhabi Health Data Services / M42
+- **Action:** An AI Physician Assistant was integrated into Malaffi and announced as available to physicians across Abu Dhabi to retrieve relevant patient-record information, summarise health histories and answer physician queries.
+- **Evidence status:** Officially announced integration and described functionality. The announcement reports more than four billion clinical records and health information for more than 14 million patients in Malaffi.
+- **Strategic mechanism:** Makes longitudinal clinical information easier for physicians to review and supports AI-assisted clinical workflows.
+- **2027 implication to test:** Whether clinical summarisation becomes embedded in preventive pathways, how clinicians verify outputs, and whether any separate payer/provider workflow is introduced.
+- **Do not infer:** Autonomous diagnosis, AI-led claims adjudication, insurer access to Malaffi records or measured reductions in claims cost.
+- **Primary source:** [Malaffi — AI Physician Assistant integration](https://www.malaffi.ae/abu-dhabi-integrates-ai-physician-assistant-into-malaffi-to-support-physicians-and-enable-more-time-for-patient-care/), 10 November 2026.
+
+### UAE-11 — Atria meeting explores precision preventive medicine
+
+- **Date:** 3 December 2026
+- **Actors:** Abu Dhabi Crown Prince; Atria Health and Research Institute
+- **Action:** A meeting explored opportunities for collaboration in precision preventive medicine, research and early detection.
+- **Evidence status:** Official account of a high-level exploratory meeting. No signed agreement, funded programme or clinical deployment is established by the report.
+- **Strategic mechanism:** Signals continued strategic interest in precision prevention and research collaboration.
+- **2027 implication to test:** Any formal agreement, research programme, investment, licensing or clinical delivery milestone.
+- **Do not infer:** A completed partnership or operational service.
+- **Primary source:** [Abu Dhabi Media Office — Crown Prince meets CEO of Atria Health and Research Institute](https://www.mediaoffice.abudhabi/en/crown-prince-news/khaled-bin-mohamed-bin-zayed-meets-ceo-of-atria-health-and-research-institute/), 3 December 2026.
+
 ## B. Saudi Arabia
 
 ### KSA-01 — Five clinical coding edits implemented on NPHIES
